@@ -11,8 +11,8 @@
 **在配置好 NVIDIA 驱动的 Ubuntu 24.04 或 WSL2 Ubuntu 终端中执行以下命令。** 建议在 Linux 主目录克隆，避免将虚拟环境放在 Windows 挂载盘上。
 
 ~~~bash
-git clone https://github.com/zwh28/qwen35-inference-optimization.git
-cd qwen35-inference-optimization
+git clone https://github.com/zwh28/SystemOptimization-project02.git
+cd SystemOptimization-project02
 bash run_all.sh
 ~~~
 
