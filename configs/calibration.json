@@ -1,0 +1,6 @@
+[
+  {"name": "cal-b1", "batch_size": 1, "bucket": false, "delta": "auto", "attention": "auto"},
+  {"name": "cal-b2", "batch_size": 2, "bucket": false, "delta": "auto", "attention": "auto"},
+  {"name": "cal-b4", "batch_size": 4, "bucket": false, "delta": "auto", "attention": "auto"},
+  {"name": "cal-b8", "batch_size": 8, "bucket": false, "delta": "auto", "attention": "auto"}
+]

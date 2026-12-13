@@ -1,0 +1,16 @@
+[
+  {
+    "name": "V1",
+    "batch_size": 8,
+    "bucket": false,
+    "delta": "auto",
+    "attention": "auto"
+  },
+  {
+    "name": "V2",
+    "batch_size": 8,
+    "bucket": true,
+    "delta": "auto",
+    "attention": "auto"
+  }
+]

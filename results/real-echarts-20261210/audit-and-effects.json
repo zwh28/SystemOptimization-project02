@@ -1,0 +1,472 @@
+{
+  "audits": [
+    {
+      "suite": "results/real-echarts-20261210/performance",
+      "status": "ok",
+      "issues": [],
+      "runs": 20,
+      "requests_per_run": 24,
+      "mode": "performance",
+      "summary_sha256": "620e826f5d3d09df7981e98f0a0b9083c5a453cf582dcfd18545bcccb680fa40"
+    },
+    {
+      "suite": "results/real-echarts-20261210/quality",
+      "status": "ok",
+      "issues": [],
+      "runs": 12,
+      "requests_per_run": 24,
+      "mode": "quality",
+      "summary_sha256": "47f09a8341b4c73e93efaab5bd523f863e8f13bfc3a154cdd53e93c498b7d3d9"
+    }
+  ],
+  "effects": [
+    {
+      "before": "cross-base",
+      "after": "cross-app",
+      "paired_repeats": 5,
+      "ratios": [
+        6.844325050443422,
+        6.610585764449419,
+        7.2024555439672415,
+        7.3624113867676755,
+        7.400072283956654
+      ],
+      "geometric_mean": 7.0771995297403345,
+      "bootstrap95": [
+        6.801647302209413,
+        7.3451138929761415
+      ],
+      "interpretation": "Five-repeat paired bootstrap describes measured variability, not universal hardware performance."
+    },
+    {
+      "before": "cross-base",
+      "after": "cross-kernel",
+      "paired_repeats": 5,
+      "ratios": [
+        1.134121355232769,
+        1.0407510329105805,
+        1.1903166577243174,
+        1.1944329904771096,
+        1.2455312418077387
+      ],
+      "geometric_mean": 1.1588762463107682,
+      "bootstrap95": [
+        1.0958079758833894,
+        1.2137774605522689
+      ],
+      "interpretation": "Five-repeat paired bootstrap describes measured variability, not universal hardware performance."
+    },
+    {
+      "before": "cross-app",
+      "after": "V3",
+      "paired_repeats": 5,
+      "ratios": [
+        1.1095117946726645,
+        1.1656012262389437,
+        1.1948006975088223,
+        1.2600973785453413,
+        1.175562441041397
+      ],
+      "geometric_mean": 1.1801180128551114,
+      "bootstrap95": [
+        1.1381155583484233,
+        1.2234933251711768
+      ],
+      "interpretation": "Five-repeat paired bootstrap describes measured variability, not universal hardware performance."
+    },
+    {
+      "before": "cross-base",
+      "after": "V3",
+      "paired_repeats": 5,
+      "ratios": [
+        7.5938593700405566,
+        7.705306873199949,
+        8.605498907708343,
+        9.277355288238319,
+        8.69924703801087
+      ],
+      "geometric_mean": 8.351930645616294,
+      "bootstrap95": [
+        7.825855972602077,
+        8.906714918298627
+      ],
+      "interpretation": "Five-repeat paired bootstrap describes measured variability, not universal hardware performance."
+    }
+  ],
+  "performance": {
+    "cross-base": {
+      "tokens_per_s": {
+        "n": 5,
+        "mean": 10.344126264762652,
+        "std": 0.24613345673307818
+      },
+      "requests_per_s": {
+        "n": 5,
+        "mean": 0.3232539457738329,
+        "std": 0.007691670522908693
+      },
+      "elapsed_s": {
+        "n": 5,
+        "mean": 74.27799506159997,
+        "std": 1.7317357078036109
+      },
+      "request_p95_s": {
+        "n": 5,
+        "mean": 70.59390177107998,
+        "std": 1.7524614681185149
+      },
+      "padding_ratio": {
+        "n": 5,
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "peak_allocated_bytes": {
+        "n": 5,
+        "mean": 1618880512,
+        "std": 0.0
+      },
+      "peak_reserved_bytes": {
+        "n": 5,
+        "mean": 1698693120,
+        "std": 0.0
+      }
+    },
+    "cross-app": {
+      "tokens_per_s": {
+        "n": 5,
+        "mean": 73.27734993536711,
+        "std": 3.935501101601064
+      },
+      "requests_per_s": {
+        "n": 5,
+        "mean": 2.2899171854802223,
+        "std": 0.12298440942503325
+      },
+      "elapsed_s": {
+        "n": 5,
+        "mean": 10.505700444800004,
+        "std": 0.5816318162088032
+      },
+      "request_p95_s": {
+        "n": 5,
+        "mean": 10.505457080399982,
+        "std": 0.581611328045814
+      },
+      "padding_ratio": {
+        "n": 5,
+        "mean": 0.5256880733944954,
+        "std": 0.0
+      },
+      "peak_allocated_bytes": {
+        "n": 5,
+        "mean": 2167469056,
+        "std": 0.0
+      },
+      "peak_reserved_bytes": {
+        "n": 5,
+        "mean": 2348810240,
+        "std": 0.0
+      }
+    },
+    "cross-kernel": {
+      "tokens_per_s": {
+        "n": 5,
+        "mean": 12.011207742818076,
+        "std": 0.8715886406207656
+      },
+      "requests_per_s": {
+        "n": 5,
+        "mean": 0.3753502419630649,
+        "std": 0.027237145019398924
+      },
+      "elapsed_s": {
+        "n": 5,
+        "mean": 64.22724902360002,
+        "std": 4.9501722553975505
+      },
+      "request_p95_s": {
+        "n": 5,
+        "mean": 61.164607386979995,
+        "std": 4.76927191552336
+      },
+      "padding_ratio": {
+        "n": 5,
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "peak_allocated_bytes": {
+        "n": 5,
+        "mean": 1598068019.2,
+        "std": 410320.2627255934
+      },
+      "peak_reserved_bytes": {
+        "n": 5,
+        "mean": 1650878054.4,
+        "std": 937874.8862299278
+      }
+    },
+    "V3": {
+      "tokens_per_s": {
+        "n": 5,
+        "mean": 86.63273489162948,
+        "std": 7.444920358757982
+      },
+      "requests_per_s": {
+        "n": 5,
+        "mean": 2.7072729653634213,
+        "std": 0.23265376121118694
+      },
+      "elapsed_s": {
+        "n": 5,
+        "mean": 8.918433658199968,
+        "std": 0.7776314397903498
+      },
+      "request_p95_s": {
+        "n": 5,
+        "mean": 8.918198266600035,
+        "std": 0.7776084153935419
+      },
+      "padding_ratio": {
+        "n": 5,
+        "mean": 0.5256880733944954,
+        "std": 0.0
+      },
+      "peak_allocated_bytes": {
+        "n": 5,
+        "mean": 1989179392,
+        "std": 0.0
+      },
+      "peak_reserved_bytes": {
+        "n": 5,
+        "mean": 2220883968,
+        "std": 0.0
+      }
+    }
+  },
+  "quality": {
+    "cross-base": {
+      "tokens_per_s": {
+        "n": 3,
+        "mean": 17.21219669697151,
+        "std": 4.046772573073451
+      },
+      "requests_per_s": {
+        "n": 3,
+        "mean": 1.9580749254576217,
+        "std": 0.42108435126176025
+      },
+      "elapsed_s": {
+        "n": 3,
+        "mean": 12.680133821000027,
+        "std": 2.96621583859417
+      },
+      "request_p95_s": {
+        "n": 3,
+        "mean": 12.111713078716669,
+        "std": 2.7561960222709097
+      },
+      "padding_ratio": {
+        "n": 3,
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "peak_allocated_bytes": {
+        "n": 3,
+        "mean": 1618881024,
+        "std": 0.0
+      },
+      "peak_reserved_bytes": {
+        "n": 3,
+        "mean": 1698693120,
+        "std": 0.0
+      },
+      "json_parse_rate": {
+        "n": 3,
+        "mean": 0.9861111111111112,
+        "std": 0.024056261216234387
+      },
+      "field_accuracy": {
+        "n": 3,
+        "mean": 0.6388888888888888,
+        "std": 0.10485881160098265
+      },
+      "exact_match": {
+        "n": 3,
+        "mean": 0.6388888888888888,
+        "std": 0.10485881160098265
+      },
+      "by_category": {
+        "bug": 0.9444444444444444,
+        "feature": 0.3333333333333333
+      }
+    },
+    "cross-app": {
+      "tokens_per_s": {
+        "n": 3,
+        "mean": 82.93071589438266,
+        "std": 15.82567181255208
+      },
+      "requests_per_s": {
+        "n": 3,
+        "mean": 9.728976187235716,
+        "std": 2.7121574502929935
+      },
+      "elapsed_s": {
+        "n": 3,
+        "mean": 2.622766224333342,
+        "std": 0.8429465542175453
+      },
+      "request_p95_s": {
+        "n": 3,
+        "mean": 2.622593368666685,
+        "std": 0.8429387998967809
+      },
+      "padding_ratio": {
+        "n": 3,
+        "mean": 0.5256880733944954,
+        "std": 0.0
+      },
+      "peak_allocated_bytes": {
+        "n": 3,
+        "mean": 2167469568,
+        "std": 0.0
+      },
+      "peak_reserved_bytes": {
+        "n": 3,
+        "mean": 2348810240,
+        "std": 0.0
+      },
+      "json_parse_rate": {
+        "n": 3,
+        "mean": 0.9861111111111112,
+        "std": 0.024056261216234387
+      },
+      "field_accuracy": {
+        "n": 3,
+        "mean": 0.6388888888888888,
+        "std": 0.13393959390267993
+      },
+      "exact_match": {
+        "n": 3,
+        "mean": 0.6388888888888888,
+        "std": 0.13393959390267993
+      },
+      "by_category": {
+        "bug": 0.9166666666666666,
+        "feature": 0.3611111111111111
+      }
+    },
+    "cross-kernel": {
+      "tokens_per_s": {
+        "n": 3,
+        "mean": 25.55047144838611,
+        "std": 3.0947686802553376
+      },
+      "requests_per_s": {
+        "n": 3,
+        "mean": 3.01885054531186,
+        "std": 0.5042635828983355
+      },
+      "elapsed_s": {
+        "n": 3,
+        "mean": 8.0877600849999,
+        "std": 1.237145172161614
+      },
+      "request_p95_s": {
+        "n": 3,
+        "mean": 7.777883578716644,
+        "std": 1.2162143996033825
+      },
+      "padding_ratio": {
+        "n": 3,
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "peak_allocated_bytes": {
+        "n": 3,
+        "mean": 1597946197.3333333,
+        "std": 529721.1813825584
+      },
+      "peak_reserved_bytes": {
+        "n": 3,
+        "mean": 1651157674.6666667,
+        "std": 1210791.271731562
+      },
+      "json_parse_rate": {
+        "n": 3,
+        "mean": 0.9861111111111112,
+        "std": 0.024056261216234387
+      },
+      "field_accuracy": {
+        "n": 3,
+        "mean": 0.6944444444444444,
+        "std": 0.048112522432468836
+      },
+      "exact_match": {
+        "n": 3,
+        "mean": 0.6944444444444444,
+        "std": 0.048112522432468836
+      },
+      "by_category": {
+        "bug": 0.9722222222222222,
+        "feature": 0.4166666666666667
+      }
+    },
+    "V3": {
+      "tokens_per_s": {
+        "n": 3,
+        "mean": 99.55648232689575,
+        "std": 42.77212317562985
+      },
+      "requests_per_s": {
+        "n": 3,
+        "mean": 11.99587498230706,
+        "std": 5.951452676819421
+      },
+      "elapsed_s": {
+        "n": 3,
+        "mean": 2.535343459666592,
+        "std": 1.6451402547723446
+      },
+      "request_p95_s": {
+        "n": 3,
+        "mean": 2.5351693586665838,
+        "std": 1.6451329959896357
+      },
+      "padding_ratio": {
+        "n": 3,
+        "mean": 0.5256880733944954,
+        "std": 0.0
+      },
+      "peak_allocated_bytes": {
+        "n": 3,
+        "mean": 1989179904,
+        "std": 0.0
+      },
+      "peak_reserved_bytes": {
+        "n": 3,
+        "mean": 2220883968,
+        "std": 0.0
+      },
+      "json_parse_rate": {
+        "n": 3,
+        "mean": 0.9861111111111112,
+        "std": 0.024056261216234387
+      },
+      "field_accuracy": {
+        "n": 3,
+        "mean": 0.6388888888888888,
+        "std": 0.13393959390267993
+      },
+      "exact_match": {
+        "n": 3,
+        "mean": 0.6388888888888888,
+        "std": 0.13393959390267993
+      },
+      "by_category": {
+        "bug": 0.9166666666666666,
+        "feature": 0.3611111111111111
+      }
+    }
+  }
+}

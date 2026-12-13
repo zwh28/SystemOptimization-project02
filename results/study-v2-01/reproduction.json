@@ -1,0 +1,20 @@
+{
+  "status": "functional_pass",
+  "requests": 2,
+  "token_match_fraction": 1.0,
+  "items": [
+    {
+      "id": "formal-0016",
+      "exact_tokens": true,
+      "expected_length": 128,
+      "actual_length": 128
+    },
+    {
+      "id": "formal-0020",
+      "exact_tokens": true,
+      "expected_length": 128,
+      "actual_length": 128
+    }
+  ],
+  "interpretation": "Separate pinned dependency environment and source copy; shared immutable model. Two-request functional replay, not a fresh five-round performance replication."
+}

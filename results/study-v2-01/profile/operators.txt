@@ -1,0 +1,65 @@
+----------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                          Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg    # of Calls  
+----------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                   aten::empty         0.29%       5.763ms         0.29%       5.763ms       2.320us          2484  
+                                      aten::to         0.46%       9.281ms         9.06%     181.790ms      21.119us          8608  
+                                aten::_to_copy         0.95%      18.990ms         8.59%     172.509ms      27.946us          6173  
+                           aten::empty_strided         0.60%      12.041ms         0.60%      12.041ms       2.191us          5495  
+                                   aten::copy_        14.20%     285.150ms        14.20%     285.150ms      37.018us          7703  
+                              aten::lift_fresh         0.00%       3.650us         0.00%       3.650us       0.281us            13  
+                                 aten::detach_         0.00%       4.077us         0.00%       4.077us       0.314us            13  
+                                  aten::select         0.26%       5.121ms         0.36%       7.291ms       1.927us          3783  
+                              aten::as_strided         0.52%      10.456ms         0.52%      10.456ms       0.524us         19964  
+                                      aten::eq         0.02%     470.793us         0.02%     470.793us      24.779us            19  
+                                     aten::any         0.00%      47.079us         0.00%      48.672us      24.336us             2  
+                                    aten::item         0.02%     351.272us        13.00%     261.041ms      13.739ms            19  
+                     aten::_local_scalar_dense        12.99%     260.690ms        12.99%     260.690ms      13.721ms            19  
+                                  aten::cumsum         0.04%     772.246us         0.07%       1.397ms      73.533us            19  
+                                     aten::sub         4.27%      85.751ms         4.27%      85.751ms     144.120us           595  
+                             aten::masked_fill         0.02%     365.458us         0.09%       1.888ms      99.384us            19  
+                                   aten::clone         0.05%       1.051ms         0.56%      11.274ms      38.089us           296  
+                              aten::empty_like         0.05%       1.041ms         0.13%       2.673ms       4.396us           608  
+                            aten::masked_fill_         0.02%     475.148us         0.02%     493.815us      25.990us            19  
+                                     aten::all         0.01%     105.230us         0.01%     107.153us     107.153us             1  
+                              aten::is_nonzero         0.00%      62.627us        12.99%     260.742ms      14.486ms            18  
+                                      aten::lt         0.00%      35.327us         0.00%      35.327us      35.327us             1  
+                                    aten::ones         0.00%      62.076us         0.03%     521.349us      27.439us            19  
+                                   aten::fill_         0.59%      11.783ms         0.59%      11.783ms      29.983us           393  
+                                   aten::slice         0.14%       2.883ms         0.19%       3.816ms       2.145us          1779  
+                                       prefill         1.55%      31.093ms        43.79%     879.037ms     879.037ms             1  
+                               aten::embedding         0.01%     111.492us         0.06%       1.195ms      74.679us            16  
+                                 aten::reshape         0.38%       7.584ms         0.83%      16.705ms       2.073us          8060  
+                                    aten::view         0.15%       2.928ms         0.15%       2.928ms       0.512us          5716  
+                            aten::index_select         0.04%     884.231us         0.05%       1.030ms      64.386us            16  
+                                 aten::resize_         0.05%       1.044ms         0.05%       1.044ms       2.440us           428  
+                                  aten::expand         0.09%       1.865ms         0.12%       2.361ms       0.958us          2463  
+                                  aten::gather         0.00%      41.178us         0.00%      41.899us      41.899us             1  
+                               aten::unsqueeze         0.17%       3.402ms         0.25%       4.990ms       1.581us          3156  
+                                     aten::mul        12.33%     247.485ms        12.33%     247.485ms      35.609us          6950  
+                                     aten::cos         0.01%     293.696us         0.01%     293.696us      18.356us            16  
+                                     aten::sin         0.01%     205.680us         0.01%     205.680us      12.855us            16  
+                                     aten::cat         0.85%      17.022ms         0.85%      17.022ms      18.706us           910  
+                                     aten::pow         1.09%      21.962ms         1.15%      23.088ms      18.266us          1264  
+                             aten::result_type         0.02%     452.522us         0.02%     452.522us       0.358us          1264  
+                                    aten::mean         1.36%      27.239ms         1.36%      27.239ms      21.550us          1264  
+                                     aten::add         9.76%     195.936ms         9.76%     195.936ms      39.647us          4942  
+                                   aten::rsqrt         1.19%      23.924ms         1.19%      23.924ms      13.002us          1840  
+                                 aten::type_as         0.07%       1.331ms         1.00%      20.062ms      20.555us           976  
+                                  aten::linear         0.35%       7.041ms         5.73%     115.106ms      38.471us          2992  
+                                       aten::t         0.29%       5.873ms         0.59%      11.778ms       3.936us          2992  
+                               aten::transpose         0.42%       8.349ms         0.63%      12.584ms       1.860us          6766  
+                                  aten::matmul         0.90%      18.104ms        14.10%     283.152ms      67.740us          4180  
+                                      aten::mm         3.89%      78.042ms         3.89%      78.042ms      26.084us          2992  
+                            aten::_unsafe_view         0.14%       2.910ms         0.14%       2.910ms       0.678us          4294  
+                                   aten::zeros         0.01%     108.681us         0.10%       1.916ms      53.222us            36  
+                                   aten::zero_         0.03%     601.580us         0.58%      11.571ms      33.832us           342  
+                                 aten::squeeze         0.07%       1.387ms         0.09%       1.710ms       2.968us           576  
+                    DeltaNet::causal_conv1d_fn         0.18%       3.617ms         0.33%       6.574ms     365.236us            18  
+                                  aten::conv1d         0.05%       1.019ms         0.62%      12.367ms      42.941us           288  
+                             aten::convolution         0.02%     500.203us         0.57%      11.348ms      39.404us           288  
+                            aten::_convolution         0.15%       3.008ms         0.54%      10.848ms      37.667us           288  
+                              aten::contiguous         0.00%      41.415us         0.08%       1.617ms      38.489us            42  
+                       aten::_conv_depthwise2d         0.21%       4.309ms         0.28%       5.660ms      19.651us           288  
+                                    aten::silu         0.76%      15.265ms         0.76%      15.265ms      15.901us           960  
+----------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 2.008s

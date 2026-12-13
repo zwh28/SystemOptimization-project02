@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qwen35-performance-lab"
+version = "0.1.0"
+description = "Evidence-driven Qwen3.5 text inference experiments"
+requires-python = ">=3.11"
+dependencies = ["transformers==5.22.2", "huggingface-hub>=0.36,<2", "safetensors>=0.5", "numpy>=1.26", "matplotlib>=3.8", "markdown-it-py==4.2.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+kernels = ["flash-linear-attention==0.6.0", "fla-core==0.6.0", "einops==0.8.2"]
+
+[project.scripts]
+qwenbench = "qwenbench.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["qwenbench*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,13 @@
+{
+  "logical_block": 2,
+  "reason": "Windows Power-Troubleshooter recorded sleep 2026-11-10T10:23:20Z to 11:21:40Z; cross-kernel repeat 2 interrupted. Entire paired block rerun after original measurements.",
+  "original_summary": "results/study-v2-01/cross-performance/summary.before-sleep-replacement.jsonl",
+  "replacement_summary": "results/study-v2-01/cross-performance-replacement/summary.jsonl",
+  "original_artifacts_preserved": [
+    "results/study-v2-01/cross-performance/cross-base-r02",
+    "results/study-v2-01/cross-performance/cross-kernel-r02",
+    "results/study-v2-01/cross-performance/cross-app-r02",
+    "results/study-v2-01/cross-performance/V3-r02"
+  ],
+  "policy": "No throughput-based exclusion. Original raw rows and all artifacts remain available."
+}

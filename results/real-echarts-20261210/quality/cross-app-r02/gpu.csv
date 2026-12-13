@@ -1,0 +1,4 @@
+timestamp, name, utilization.gpu [%], utilization.memory [%], memory.used [MiB], temperature.gpu, clocks.current.sm [MHz], power.draw [W], power.limit [W]
+2026/12/10 16:40:20.844, NVIDIA GeForce RTX 5060 Laptop GPU, 32 %, 15 %, 4198 MiB, 67, 2535 MHz, 44.67 W, [N/A]
+2026/12/10 16:40:21.849, NVIDIA GeForce RTX 5060 Laptop GPU, 99 %, 45 %, 4227 MiB, 66, 2745 MHz, 67.77 W, [N/A]
+2026/12/10 16:40:22.851, NVIDIA GeForce RTX 5060 Laptop GPU, 76 %, 37 %, 4227 MiB, 69, 2760 MHz, 59.31 W, [N/A]

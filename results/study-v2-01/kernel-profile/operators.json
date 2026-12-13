@@ -1,0 +1,722 @@
+[
+  {
+    "name": "aten::empty",
+    "calls": 2358,
+    "self_cpu_us": 5931.238000000067,
+    "self_device_us": 0,
+    "cpu_us": 5931.238000000067,
+    "device_us": 0
+  },
+  {
+    "name": "aten::to",
+    "calls": 6610,
+    "self_cpu_us": 5603.90100000689,
+    "self_device_us": 0,
+    "cpu_us": 140731.64099999785,
+    "device_us": 0
+  },
+  {
+    "name": "aten::_to_copy",
+    "calls": 4733,
+    "self_cpu_us": 13269.836999984116,
+    "self_device_us": 0,
+    "cpu_us": 135127.73999999094,
+    "device_us": 0
+  },
+  {
+    "name": "aten::empty_strided",
+    "calls": 5225,
+    "self_cpu_us": 12447.409000008262,
+    "self_device_us": 0,
+    "cpu_us": 12447.409000008262,
+    "device_us": 0
+  },
+  {
+    "name": "aten::copy_",
+    "calls": 6389,
+    "self_cpu_us": 148946.1189999994,
+    "self_device_us": 0,
+    "cpu_us": 148946.1189999994,
+    "device_us": 0
+  },
+  {
+    "name": "aten::lift_fresh",
+    "calls": 13,
+    "self_cpu_us": 4.438000000005559,
+    "self_device_us": 0,
+    "cpu_us": 4.438000000005559,
+    "device_us": 0
+  },
+  {
+    "name": "aten::detach_",
+    "calls": 13,
+    "self_cpu_us": 5.326999999982945,
+    "self_device_us": 0,
+    "cpu_us": 5.326999999982945,
+    "device_us": 0
+  },
+  {
+    "name": "aten::select",
+    "calls": 129,
+    "self_cpu_us": 202.24599999776274,
+    "self_device_us": 0,
+    "cpu_us": 276.90499999905296,
+    "device_us": 0
+  },
+  {
+    "name": "aten::as_strided",
+    "calls": 9110,
+    "self_cpu_us": 5887.762000004057,
+    "self_device_us": 0,
+    "cpu_us": 5887.762000004057,
+    "device_us": 0
+  },
+  {
+    "name": "aten::eq",
+    "calls": 19,
+    "self_cpu_us": 442.27199999965615,
+    "self_device_us": 0,
+    "cpu_us": 442.27199999965615,
+    "device_us": 0
+  },
+  {
+    "name": "aten::any",
+    "calls": 2,
+    "self_cpu_us": 178.42000000000007,
+    "self_device_us": 0,
+    "cpu_us": 180.4350000000004,
+    "device_us": 0
+  },
+  {
+    "name": "aten::item",
+    "calls": 19,
+    "self_cpu_us": 1540.6339999994225,
+    "self_device_us": 0,
+    "cpu_us": 627958.4209999997,
+    "device_us": 0
+  },
+  {
+    "name": "aten::_local_scalar_dense",
+    "calls": 19,
+    "self_cpu_us": 626417.7870000002,
+    "self_device_us": 0,
+    "cpu_us": 626417.7870000002,
+    "device_us": 0
+  },
+  {
+    "name": "aten::cumsum",
+    "calls": 1,
+    "self_cpu_us": 31.83100000000013,
+    "self_device_us": 0,
+    "cpu_us": 31.990999999999985,
+    "device_us": 0
+  },
+  {
+    "name": "aten::sub",
+    "calls": 1,
+    "self_cpu_us": 35.77899999999954,
+    "self_device_us": 0,
+    "cpu_us": 35.77899999999954,
+    "device_us": 0
+  },
+  {
+    "name": "aten::masked_fill",
+    "calls": 1,
+    "self_cpu_us": 710.7759999999989,
+    "self_device_us": 0,
+    "cpu_us": 1051.3219999999992,
+    "device_us": 0
+  },
+  {
+    "name": "aten::clone",
+    "calls": 1016,
+    "self_cpu_us": 2163.3679999926408,
+    "self_device_us": 0,
+    "cpu_us": 28676.384000001035,
+    "device_us": 0
+  },
+  {
+    "name": "aten::empty_like",
+    "calls": 1508,
+    "self_cpu_us": 1896.2400000036232,
+    "self_device_us": 0,
+    "cpu_us": 6697.574000005798,
+    "device_us": 0
+  },
+  {
+    "name": "aten::masked_fill_",
+    "calls": 1,
+    "self_cpu_us": 37.89300000000003,
+    "self_device_us": 0,
+    "cpu_us": 37.89300000000003,
+    "device_us": 0
+  },
+  {
+    "name": "aten::all",
+    "calls": 1,
+    "self_cpu_us": 19.79899999999907,
+    "self_device_us": 0,
+    "cpu_us": 20.829999999999927,
+    "device_us": 0
+  },
+  {
+    "name": "aten::is_nonzero",
+    "calls": 18,
+    "self_cpu_us": 51.58000000088941,
+    "self_device_us": 0,
+    "cpu_us": 626422.4750000006,
+    "device_us": 0
+  },
+  {
+    "name": "aten::lt",
+    "calls": 1,
+    "self_cpu_us": 177.02800000000025,
+    "self_device_us": 0,
+    "cpu_us": 177.02800000000025,
+    "device_us": 0
+  },
+  {
+    "name": "aten::ones",
+    "calls": 1,
+    "self_cpu_us": 19.70800000000054,
+    "self_device_us": 0,
+    "cpu_us": 54.33400000000074,
+    "device_us": 0
+  },
+  {
+    "name": "aten::fill_",
+    "calls": 105,
+    "self_cpu_us": 14145.652999999344,
+    "self_device_us": 0,
+    "cpu_us": 14145.652999999344,
+    "device_us": 0
+  },
+  {
+    "name": "aten::slice",
+    "calls": 1761,
+    "self_cpu_us": 1707.5939999934199,
+    "self_device_us": 0,
+    "cpu_us": 2926.1649999988385,
+    "device_us": 0
+  },
+  {
+    "name": "prefill",
+    "calls": 1,
+    "self_cpu_us": 30545.917999999772,
+    "self_device_us": 0,
+    "cpu_us": 387127.261,
+    "device_us": 0
+  },
+  {
+    "name": "aten::embedding",
+    "calls": 16,
+    "self_cpu_us": 149.09399999930247,
+    "self_device_us": 0,
+    "cpu_us": 1199.0429999995104,
+    "device_us": 0
+  },
+  {
+    "name": "aten::reshape",
+    "calls": 5576,
+    "self_cpu_us": 6093.512999991923,
+    "self_device_us": 0,
+    "cpu_us": 11105.030999996517,
+    "device_us": 0
+  },
+  {
+    "name": "aten::view",
+    "calls": 5140,
+    "self_cpu_us": 2973.105000005011,
+    "self_device_us": 0,
+    "cpu_us": 2973.105000005011,
+    "device_us": 0
+  },
+  {
+    "name": "aten::index_select",
+    "calls": 16,
+    "self_cpu_us": 783.7209999989245,
+    "self_device_us": 0,
+    "cpu_us": 968.5929999997243,
+    "device_us": 0
+  },
+  {
+    "name": "aten::resize_",
+    "calls": 320,
+    "self_cpu_us": 937.7660000012875,
+    "self_device_us": 0,
+    "cpu_us": 937.7660000012875,
+    "device_us": 0
+  },
+  {
+    "name": "aten::expand",
+    "calls": 33,
+    "self_cpu_us": 56.57200000022203,
+    "self_device_us": 0,
+    "cpu_us": 76.59499999966829,
+    "device_us": 0
+  },
+  {
+    "name": "aten::gather",
+    "calls": 1,
+    "self_cpu_us": 54.88600000000042,
+    "self_device_us": 0,
+    "cpu_us": 55.38600000000042,
+    "device_us": 0
+  },
+  {
+    "name": "aten::unsqueeze",
+    "calls": 1104,
+    "self_cpu_us": 1920.9099999987393,
+    "self_device_us": 0,
+    "cpu_us": 2399.968999999697,
+    "device_us": 0
+  },
+  {
+    "name": "aten::mul",
+    "calls": 4016,
+    "self_cpu_us": 129674.12299999918,
+    "self_device_us": 0,
+    "cpu_us": 129674.12299999918,
+    "device_us": 0
+  },
+  {
+    "name": "aten::cos",
+    "calls": 16,
+    "self_cpu_us": 433.0170000004164,
+    "self_device_us": 0,
+    "cpu_us": 433.0170000004164,
+    "device_us": 0
+  },
+  {
+    "name": "aten::sin",
+    "calls": 16,
+    "self_cpu_us": 309.7330000002312,
+    "self_device_us": 0,
+    "cpu_us": 309.7330000002312,
+    "device_us": 0
+  },
+  {
+    "name": "aten::cat",
+    "calls": 910,
+    "self_cpu_us": 23326.476000000275,
+    "self_device_us": 0,
+    "cpu_us": 23326.476000000275,
+    "device_us": 0
+  },
+  {
+    "name": "aten::pow",
+    "calls": 1264,
+    "self_cpu_us": 71499.28299999824,
+    "self_device_us": 0,
+    "cpu_us": 72454.45699999845,
+    "device_us": 0
+  },
+  {
+    "name": "aten::result_type",
+    "calls": 1264,
+    "self_cpu_us": 426.546000000033,
+    "self_device_us": 0,
+    "cpu_us": 426.546000000033,
+    "device_us": 0
+  },
+  {
+    "name": "aten::mean",
+    "calls": 1264,
+    "self_cpu_us": 34066.705999997066,
+    "self_device_us": 0,
+    "cpu_us": 34066.705999997066,
+    "device_us": 0
+  },
+  {
+    "name": "aten::add",
+    "calls": 3520,
+    "self_cpu_us": 94344.99400000095,
+    "self_device_us": 0,
+    "cpu_us": 94344.99400000095,
+    "device_us": 0
+  },
+  {
+    "name": "aten::rsqrt",
+    "calls": 1264,
+    "self_cpu_us": 52436.52500000545,
+    "self_device_us": 0,
+    "cpu_us": 52436.52500000545,
+    "device_us": 0
+  },
+  {
+    "name": "aten::type_as",
+    "calls": 976,
+    "self_cpu_us": 1562.6230000026808,
+    "self_device_us": 0,
+    "cpu_us": 37515.786000000604,
+    "device_us": 0
+  },
+  {
+    "name": "aten::linear",
+    "calls": 2992,
+    "self_cpu_us": 4665.0899999989815,
+    "self_device_us": 0,
+    "cpu_us": 140716.94200000266,
+    "device_us": 0
+  },
+  {
+    "name": "aten::t",
+    "calls": 2992,
+    "self_cpu_us": 5334.983000008859,
+    "self_device_us": 0,
+    "cpu_us": 11841.859000008248,
+    "device_us": 0
+  },
+  {
+    "name": "aten::transpose",
+    "calls": 4606,
+    "self_cpu_us": 6096.0760000075825,
+    "self_device_us": 0,
+    "cpu_us": 9402.420000007576,
+    "device_us": 0
+  },
+  {
+    "name": "aten::matmul",
+    "calls": 2992,
+    "self_cpu_us": 10389.252000003595,
+    "self_device_us": 0,
+    "cpu_us": 124209.99299999542,
+    "device_us": 0
+  },
+  {
+    "name": "aten::mm",
+    "calls": 2992,
+    "self_cpu_us": 108605.80899999711,
+    "self_device_us": 0,
+    "cpu_us": 108605.80899999711,
+    "device_us": 0
+  },
+  {
+    "name": "aten::_unsafe_view",
+    "calls": 3088,
+    "self_cpu_us": 1918.3159999947711,
+    "self_device_us": 0,
+    "cpu_us": 1918.3159999947711,
+    "device_us": 0
+  },
+  {
+    "name": "aten::zeros",
+    "calls": 36,
+    "self_cpu_us": 143.73799999996845,
+    "self_device_us": 0,
+    "cpu_us": 1718.3890000000392,
+    "device_us": 0
+  },
+  {
+    "name": "aten::zero_",
+    "calls": 72,
+    "self_cpu_us": 112.18800000011106,
+    "self_device_us": 0,
+    "cpu_us": 13816.210000000152,
+    "device_us": 0
+  },
+  {
+    "name": "aten::squeeze",
+    "calls": 576,
+    "self_cpu_us": 1588.5269999998127,
+    "self_device_us": 0,
+    "cpu_us": 1859.3609999983819,
+    "device_us": 0
+  },
+  {
+    "name": "DeltaNet::causal_conv1d_fn",
+    "calls": 18,
+    "self_cpu_us": 2826.997000000021,
+    "self_device_us": 0,
+    "cpu_us": 8487.352999999966,
+    "device_us": 0
+  },
+  {
+    "name": "aten::conv1d",
+    "calls": 288,
+    "self_cpu_us": 623.0450000004639,
+    "self_device_us": 0,
+    "cpu_us": 16008.501000001088,
+    "device_us": 0
+  },
+  {
+    "name": "aten::convolution",
+    "calls": 288,
+    "self_cpu_us": 570.5620000008748,
+    "self_device_us": 0,
+    "cpu_us": 15385.456000000624,
+    "device_us": 0
+  },
+  {
+    "name": "aten::_convolution",
+    "calls": 288,
+    "self_cpu_us": 3388.9750000002023,
+    "self_device_us": 0,
+    "cpu_us": 14814.89399999975,
+    "device_us": 0
+  },
+  {
+    "name": "aten::contiguous",
+    "calls": 888,
+    "self_cpu_us": 985.1759999976821,
+    "self_device_us": 0,
+    "cpu_us": 25570.922999998314,
+    "device_us": 0
+  },
+  {
+    "name": "aten::_conv_depthwise2d",
+    "calls": 288,
+    "self_cpu_us": 6322.358000001892,
+    "self_device_us": 0,
+    "cpu_us": 7871.679000001626,
+    "device_us": 0
+  },
+  {
+    "name": "aten::silu",
+    "calls": 960,
+    "self_cpu_us": 18218.214999998287,
+    "self_device_us": 0,
+    "cpu_us": 18218.214999998287,
+    "device_us": 0
+  },
+  {
+    "name": "aten::split_with_sizes",
+    "calls": 288,
+    "self_cpu_us": 825.7069999980704,
+    "self_device_us": 0,
+    "cpu_us": 1324.568999997322,
+    "device_us": 0
+  },
+  {
+    "name": "aten::_reshape_alias",
+    "calls": 865,
+    "self_cpu_us": 253.8880000029967,
+    "self_device_us": 0,
+    "cpu_us": 253.8880000029967,
+    "device_us": 0
+  },
+  {
+    "name": "aten::sigmoid",
+    "calls": 384,
+    "self_cpu_us": 8394.249999998985,
+    "self_device_us": 0,
+    "cpu_us": 8394.249999998985,
+    "device_us": 0
+  },
+  {
+    "name": "aten::exp",
+    "calls": 288,
+    "self_cpu_us": 8621.494999999733,
+    "self_device_us": 0,
+    "cpu_us": 8621.494999999733,
+    "device_us": 0
+  },
+  {
+    "name": "aten::neg",
+    "calls": 480,
+    "self_cpu_us": 11103.48899999918,
+    "self_device_us": 0,
+    "cpu_us": 11103.48899999918,
+    "device_us": 0
+  },
+  {
+    "name": "aten::softplus",
+    "calls": 288,
+    "self_cpu_us": 6987.190000001847,
+    "self_device_us": 0,
+    "cpu_us": 6987.190000001847,
+    "device_us": 0
+  },
+  {
+    "name": "DeltaNet::torch_chunk_gated_delta_rule",
+    "calls": 18,
+    "self_cpu_us": 1730.2950000000164,
+    "self_device_us": 0,
+    "cpu_us": 33827.822000000015,
+    "device_us": 0
+  },
+  {
+    "name": "ChunkGatedDeltaRuleFunction",
+    "calls": 18,
+    "self_cpu_us": 22344.433000000034,
+    "self_device_us": 0,
+    "cpu_us": 32097.527,
+    "device_us": 0
+  },
+  {
+    "name": "aten::new_empty",
+    "calls": 324,
+    "self_cpu_us": 207.93100000203412,
+    "self_device_us": 0,
+    "cpu_us": 1073.2280000021565,
+    "device_us": 0
+  },
+  {
+    "name": "aten::new_zeros",
+    "calls": 18,
+    "self_cpu_us": 33.71400000009089,
+    "self_device_us": 0,
+    "cpu_us": 3537.974000000024,
+    "device_us": 0
+  },
+  {
+    "name": "aten::zeros_like",
+    "calls": 18,
+    "self_cpu_us": 39.323999999927764,
+    "self_device_us": 0,
+    "cpu_us": 9049.265999999989,
+    "device_us": 0
+  },
+  {
+    "name": "aten::chunk",
+    "calls": 96,
+    "self_cpu_us": 278.82499999903666,
+    "self_device_us": 0,
+    "cpu_us": 1361.6119999990951,
+    "device_us": 0
+  },
+  {
+    "name": "aten::split",
+    "calls": 96,
+    "self_cpu_us": 561.894000000415,
+    "self_device_us": 0,
+    "cpu_us": 1082.7870000000585,
+    "device_us": 0
+  },
+  {
+    "name": "aten::narrow",
+    "calls": 192,
+    "self_cpu_us": 279.47399999836125,
+    "self_device_us": 0,
+    "cpu_us": 520.8929999996435,
+    "device_us": 0
+  },
+  {
+    "name": "aten::scaled_dot_product_attention",
+    "calls": 96,
+    "self_cpu_us": 1450.0219999995134,
+    "self_device_us": 0,
+    "cpu_us": 9614.61499999958,
+    "device_us": 0
+  },
+  {
+    "name": "aten::_scaled_dot_product_flash_attention",
+    "calls": 96,
+    "self_cpu_us": 684.7229999948977,
+    "self_device_us": 0,
+    "cpu_us": 8164.593000000066,
+    "device_us": 0
+  },
+  {
+    "name": "aten::_flash_attention_forward",
+    "calls": 96,
+    "self_cpu_us": 4949.259999994745,
+    "self_device_us": 0,
+    "cpu_us": 6923.205000000977,
+    "device_us": 0
+  },
+  {
+    "name": "aten::arange",
+    "calls": 32,
+    "self_cpu_us": 990.3179999985732,
+    "self_device_us": 0,
+    "cpu_us": 1501.3049999995274,
+    "device_us": 0
+  },
+  {
+    "name": "aten::argmax",
+    "calls": 16,
+    "self_cpu_us": 699.7060000007623,
+    "self_device_us": 0,
+    "cpu_us": 705.037000000535,
+    "device_us": 0
+  },
+  {
+    "name": "aten::full",
+    "calls": 32,
+    "self_cpu_us": 91.50799999869196,
+    "self_device_us": 0,
+    "cpu_us": 554.7999999987078,
+    "device_us": 0
+  },
+  {
+    "name": "aten::__or__",
+    "calls": 16,
+    "self_cpu_us": 37.9110000001383,
+    "self_device_us": 0,
+    "cpu_us": 382.45000000006985,
+    "device_us": 0
+  },
+  {
+    "name": "aten::bitwise_or",
+    "calls": 16,
+    "self_cpu_us": 344.53899999993155,
+    "self_device_us": 0,
+    "cpu_us": 344.53899999993155,
+    "device_us": 0
+  },
+  {
+    "name": "aten::bitwise_not",
+    "calls": 16,
+    "self_cpu_us": 685.8490000005113,
+    "self_device_us": 0,
+    "cpu_us": 685.8490000005113,
+    "device_us": 0
+  },
+  {
+    "name": "aten::__and__",
+    "calls": 16,
+    "self_cpu_us": 35.720000000845175,
+    "self_device_us": 0,
+    "cpu_us": 406.4790000007488,
+    "device_us": 0
+  },
+  {
+    "name": "aten::bitwise_and",
+    "calls": 16,
+    "self_cpu_us": 370.7589999999036,
+    "self_device_us": 0,
+    "cpu_us": 370.7589999999036,
+    "device_us": 0
+  },
+  {
+    "name": "aten::max",
+    "calls": 16,
+    "self_cpu_us": 462.96300000027986,
+    "self_device_us": 0,
+    "cpu_us": 490.70799999980954,
+    "device_us": 0
+  },
+  {
+    "name": "decode",
+    "calls": 15,
+    "self_cpu_us": 197530.27400000545,
+    "self_device_us": 0,
+    "cpu_us": 785759.5290000007,
+    "device_us": 0
+  },
+  {
+    "name": "DeltaNet::causal_conv1d_update",
+    "calls": 270,
+    "self_cpu_us": 24256.697000007145,
+    "self_device_us": 0,
+    "cpu_us": 55676.65600000159,
+    "device_us": 0
+  },
+  {
+    "name": "DeltaNet::torch_recurrent_gated_delta_rule",
+    "calls": 270,
+    "self_cpu_us": 13036.001000000746,
+    "self_device_us": 0,
+    "cpu_us": 74576.49299999885,
+    "device_us": 0
+  },
+  {
+    "name": "FusedRecurrentFunction",
+    "calls": 270,
+    "self_cpu_us": 40093.32299999846,
+    "self_device_us": 0,
+    "cpu_us": 61540.49199999811,
+    "device_us": 0
+  }
+]

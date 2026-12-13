@@ -1,0 +1,22 @@
+{
+  "source": "calibration only",
+  "stats": {
+    "V1": {
+      "n": 5,
+      "mean": 157.45979867852643,
+      "std": 13.608722034212473
+    },
+    "V2": {
+      "n": 5,
+      "mean": 178.71530981416686,
+      "std": 16.517238029755454
+    }
+  },
+  "chosen": {
+    "name": "V1",
+    "batch_size": 8,
+    "bucket": false,
+    "delta": "auto",
+    "attention": "auto"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "spec": {
+    "name": "V3",
+    "batch_size": 8,
+    "bucket": false,
+    "delta": "fla",
+    "attention": "auto"
+  },
+  "attention_resolved": "sdpa",
+  "delta_before": {
+    "torch_chunk_gated_delta_rule": [
+      "transformers.models.qwen3_5.modeling_qwen3_5.torch_chunk_gated_delta_rule",
+      "transformers.models.qwen3_5.modeling_qwen3_5.torch_chunk_gated_delta_rule",
+      "fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule",
+      "fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule",
+      "fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule"
+    ],
+    "torch_recurrent_gated_delta_rule": [
+      "transformers.models.qwen3_5.modeling_qwen3_5.torch_recurrent_gated_delta_rule",
+      "transformers.models.qwen3_5.modeling_qwen3_5.torch_recurrent_gated_delta_rule",
+      "fla.ops.gated_delta_rule.fused_recurrent.fused_recurrent_gated_delta_rule"
+    ],
+    "causal_conv1d_fn": [
+      "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_fn",
+      "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_fn"
+    ],
+    "causal_conv1d_update": [
+      "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_update",
+      "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_update"
+    ]
+  },
+  "delta_after": {
+    "torch_chunk_gated_delta_rule": [
+      "fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule",
+      "fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule",
+      "fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule"
+    ],
+    "torch_recurrent_gated_delta_rule": [
+      "fla.ops.gated_delta_rule.fused_recurrent.fused_recurrent_gated_delta_rule"
+    ],
+    "causal_conv1d_fn": [
+      "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_fn",
+      "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_fn"
+    ],
+    "causal_conv1d_update": [
+      "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_update",
+      "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_update"
+    ]
+  },
+  "calls": {
+    "generate:causal_conv1d_fn": 144,
+    "generate:torch_chunk_gated_delta_rule": 144,
+    "generate:causal_conv1d_update": 18288,
+    "generate:torch_recurrent_gated_delta_rule": 18288
+  },
+  "load_s": 0.5532529930005694,
+  "compile_first_decode_s": null,
+  "parameter_count": 752393024,
+  "loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  }
+}

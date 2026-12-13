@@ -1,0 +1,12 @@
+{
+  "profile": "results/study-v2-01/profile",
+  "delta_rule_device_us": 0,
+  "observed_fla": false,
+  "kernel_self_device_us": 0,
+  "rule_fraction_estimate": null,
+  "warning": "Inclusive range estimate; inspect trace for overlap and CPU launch gaps.",
+  "cuda_event_rule_fraction": 0.32939824705379045,
+  "selection_evidence": "CUDA Events; profiler device activities unavailable, not treated as zero performance",
+  "candidate": "fla",
+  "reason": "Measured DeltaNet reference rule is a material GPU hotspot; test FLA next."
+}

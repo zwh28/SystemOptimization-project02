@@ -1,0 +1,16 @@
+[
+  {
+    "name": "reference",
+    "batch_size": 8,
+    "bucket": false,
+    "delta": "reference",
+    "attention": "auto"
+  },
+  {
+    "name": "fla",
+    "batch_size": 8,
+    "bucket": false,
+    "delta": "fla",
+    "attention": "auto"
+  }
+]

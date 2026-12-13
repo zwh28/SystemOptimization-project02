@@ -1,0 +1,61 @@
+{
+  "spec": {
+    "name": "V1",
+    "batch_size": 8,
+    "bucket": false,
+    "delta": "auto",
+    "attention": "auto"
+  },
+  "attention_resolved": "sdpa",
+  "delta_before": {
+    "torch_chunk_gated_delta_rule": [
+      "transformers.models.qwen3_5.modeling_qwen3_5.torch_chunk_gated_delta_rule",
+      "transformers.models.qwen3_5.modeling_qwen3_5.torch_chunk_gated_delta_rule"
+    ],
+    "torch_recurrent_gated_delta_rule": [
+      "transformers.models.qwen3_5.modeling_qwen3_5.torch_recurrent_gated_delta_rule",
+      "transformers.models.qwen3_5.modeling_qwen3_5.torch_recurrent_gated_delta_rule"
+    ],
+    "causal_conv1d_fn": [
+      "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_fn",
+      "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_fn"
+    ],
+    "causal_conv1d_update": [
+      "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_update",
+      "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_update"
+    ]
+  },
+  "delta_after": {
+    "torch_chunk_gated_delta_rule": [
+      "transformers.models.qwen3_5.modeling_qwen3_5.torch_chunk_gated_delta_rule",
+      "transformers.models.qwen3_5.modeling_qwen3_5.torch_chunk_gated_delta_rule"
+    ],
+    "torch_recurrent_gated_delta_rule": [
+      "transformers.models.qwen3_5.modeling_qwen3_5.torch_recurrent_gated_delta_rule",
+      "transformers.models.qwen3_5.modeling_qwen3_5.torch_recurrent_gated_delta_rule"
+    ],
+    "causal_conv1d_fn": [
+      "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_fn",
+      "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_fn"
+    ],
+    "causal_conv1d_update": [
+      "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_update",
+      "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_update"
+    ]
+  },
+  "calls": {
+    "generate:causal_conv1d_fn": 108,
+    "generate:torch_chunk_gated_delta_rule": 108,
+    "generate:causal_conv1d_update": 13716,
+    "generate:torch_recurrent_gated_delta_rule": 13716
+  },
+  "load_s": 0.5705353650000689,
+  "compile_first_decode_s": null,
+  "parameter_count": 752393024,
+  "loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  }
+}

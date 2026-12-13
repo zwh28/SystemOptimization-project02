@@ -1,0 +1,35 @@
+{
+  "ranges": {
+    "causal_conv1d_fn": {
+      "calls": 18,
+      "cuda_event_s": 0.1482835850715637,
+      "cpu_s": 0.009582443999988755
+    },
+    "torch_chunk_gated_delta_rule": {
+      "calls": 18,
+      "cuda_event_s": 0.11305779147148132,
+      "cpu_s": 0.035303312000451115
+    },
+    "prefill": {
+      "calls": 1,
+      "cuda_event_s": 0.9736506958007812,
+      "cpu_s": 0.3840113900000688
+    },
+    "causal_conv1d_update": {
+      "calls": 270,
+      "cuda_event_s": 0.049500672126188895,
+      "cpu_s": 0.06647169500001837
+    },
+    "torch_recurrent_gated_delta_rule": {
+      "calls": 270,
+      "cuda_event_s": 0.06596611183509228,
+      "cpu_s": 0.08490306100338785
+    },
+    "decode": {
+      "calls": 15,
+      "cuda_event_s": 0.8229412117004394,
+      "cpu_s": 0.7846503220000614
+    }
+  },
+  "interpretation": "Independent diagnostic CUDA Event ranges include stream/launch waits; no hardware counters or bandwidth claim."
+}

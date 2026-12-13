@@ -1,0 +1,6 @@
+[
+  {"name":"cross-base","batch_size":1,"bucket":false,"delta":"reference","attention":"auto"},
+  {"name":"cross-app","batch_size":8,"bucket":false,"delta":"reference","attention":"auto"},
+  {"name":"cross-kernel","batch_size":1,"bucket":false,"delta":"fla","attention":"auto"},
+  {"name":"V3","batch_size":8,"bucket":false,"delta":"fla","attention":"auto"}
+]

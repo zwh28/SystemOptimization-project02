@@ -1,0 +1,233 @@
+{
+  "data": {
+    "status": "ok",
+    "counts": {
+      "calibration": 24,
+      "formal": 120
+    },
+    "issues": [],
+    "human_review": "not substituted; this is rule-based source consistency verification"
+  },
+  "suites": [
+    {
+      "suite": "results/study-v2-01/kernel-length-128",
+      "status": "ok",
+      "issues": [],
+      "runs": 5,
+      "requests_per_run": 40,
+      "mode": "performance",
+      "summary_sha256": "38fc66b535755b4b900b4a3f4656d125e497dd92b78c67059edbea6a772e12d0"
+    },
+    {
+      "suite": "results/study-v2-01/kernel-length-1024",
+      "status": "ok",
+      "issues": [],
+      "runs": 5,
+      "requests_per_run": 40,
+      "mode": "performance",
+      "summary_sha256": "8f6323851cfebc5696436fe637d47698caca8845d1d68e5a531798dbf89638cd"
+    },
+    {
+      "suite": "results/study-v2-01/cross-quality",
+      "status": "ok",
+      "issues": [],
+      "runs": 12,
+      "requests_per_run": 120,
+      "mode": "quality",
+      "summary_sha256": "d10b7df88d3f30b92e966c619f8bc75ba829aa6e0be2a496a936d1e168be9825"
+    },
+    {
+      "suite": "results/study-v2-01/application",
+      "status": "ok",
+      "issues": [],
+      "runs": 15,
+      "requests_per_run": 120,
+      "mode": "performance",
+      "summary_sha256": "c19a87319469fb169af1318fed4683085145625cbf84709de2f7f8406a92da39"
+    },
+    {
+      "suite": "results/study-v2-01/kernel-length-512",
+      "status": "ok",
+      "issues": [],
+      "runs": 5,
+      "requests_per_run": 40,
+      "mode": "performance",
+      "summary_sha256": "ae2a5b2a603a8e0c1db4ba8dd3e866b1f4f9382336611513e2840812295e2568"
+    },
+    {
+      "suite": "results/study-v2-01/cross-performance",
+      "status": "ok",
+      "issues": [],
+      "runs": 20,
+      "requests_per_run": 120,
+      "mode": "performance",
+      "summary_sha256": "b9a1edb3330c8ec38be2043773a2384e796be27c92d01cebc5c3f002f0d4120d"
+    },
+    {
+      "suite": "results/study-v2-01/quality",
+      "status": "ok",
+      "issues": [],
+      "runs": 9,
+      "requests_per_run": 120,
+      "mode": "quality",
+      "summary_sha256": "18d5d056913451564c14657ac0e326a21f44133efa8eea830ad7161463ba5453"
+    },
+    {
+      "suite": "results/study-v2-01/length-512",
+      "status": "ok",
+      "issues": [],
+      "runs": 15,
+      "requests_per_run": 40,
+      "mode": "performance",
+      "summary_sha256": "68a187cf045d57f3e07141d90dec8212b7aaa231c0b0941787fc5320e12d8bb6"
+    },
+    {
+      "suite": "results/study-v2-01/bucket-calibration",
+      "status": "ok",
+      "issues": [],
+      "runs": 10,
+      "requests_per_run": 24,
+      "mode": "performance",
+      "summary_sha256": "eeb0f64be0a6116de861b28abef253d08231ab98cab0c3ecab04c36c20fff224"
+    },
+    {
+      "suite": "results/study-v2-01/cross-performance-replacement",
+      "status": "ok",
+      "issues": [],
+      "runs": 4,
+      "requests_per_run": 120,
+      "mode": "performance",
+      "summary_sha256": "9640ca63c94ac6877029518e03da3ecd7e2d6e69cf38f595620f1ef81e50373c"
+    },
+    {
+      "suite": "results/study-v2-01/length-1024",
+      "status": "ok",
+      "issues": [],
+      "runs": 15,
+      "requests_per_run": 40,
+      "mode": "performance",
+      "summary_sha256": "4385090df909a9626a9f6145f4e49cd5e3ed53fbd4b695ea0ce0cffbbd78f270"
+    },
+    {
+      "suite": "results/study-v2-01/length-128",
+      "status": "ok",
+      "issues": [],
+      "runs": 15,
+      "requests_per_run": 40,
+      "mode": "performance",
+      "summary_sha256": "74f77fd033c022ad0759dec645a7993fb81c21a278b27c717b9c9c8e552b8985"
+    },
+    {
+      "suite": "results/calibration-v2-01",
+      "status": "ok",
+      "issues": [],
+      "runs": 20,
+      "requests_per_run": 24,
+      "mode": "performance",
+      "summary_sha256": "1181b6240caca838e41f9fa9c56ae8311c7be5b35336d5d4baca3b8255f124d8"
+    }
+  ],
+  "effects": [
+    {
+      "before": "cross-base",
+      "after": "cross-app",
+      "paired_repeats": 5,
+      "ratios": [
+        6.456095490031589,
+        6.24392203937259,
+        7.723405626881339,
+        8.614640878740811,
+        7.260327879731686
+      ],
+      "geometric_mean": 7.209181085893014,
+      "bootstrap95": [
+        6.52172096972104,
+        7.969106953593052
+      ],
+      "interpretation": "Five-repeat paired bootstrap describes measured variability, not universal hardware performance."
+    },
+    {
+      "before": "cross-base",
+      "after": "cross-kernel",
+      "paired_repeats": 5,
+      "ratios": [
+        1.173797208089687,
+        1.1218779086551427,
+        1.1474940046362934,
+        1.1610960311993983,
+        1.3210551874461849
+      ],
+      "geometric_mean": 1.1830841579262708,
+      "bootstrap95": [
+        1.1398613727205158,
+        1.2516309381154371
+      ],
+      "interpretation": "Five-repeat paired bootstrap describes measured variability, not universal hardware performance."
+    },
+    {
+      "before": "cross-app",
+      "after": "V3",
+      "paired_repeats": 5,
+      "ratios": [
+        1.2316052366431178,
+        1.1973460311202353,
+        0.9002194312199214,
+        0.9442714532845842,
+        1.1621944441175314
+      ],
+      "geometric_mean": 1.0781595866040243,
+      "bootstrap95": [
+        0.9622154759379262,
+        1.203738750039885
+      ],
+      "interpretation": "Five-repeat paired bootstrap describes measured variability, not universal hardware performance."
+    },
+    {
+      "before": "cross-base",
+      "after": "V3",
+      "paired_repeats": 5,
+      "ratios": [
+        7.951361013790922,
+        7.476135272466936,
+        6.952759820511861,
+        8.134559462093373,
+        8.437912724295781
+      ],
+      "geometric_mean": 7.772647699319966,
+      "bootstrap95": [
+        7.279416589786908,
+        8.21704984205817
+      ],
+      "interpretation": "Five-repeat paired bootstrap describes measured variability, not universal hardware performance."
+    }
+  ],
+  "quality": {
+    "before": "cross-app",
+    "after": "V3",
+    "matched_requests": 120,
+    "metrics": {
+      "correct_fields": {
+        "mean_delta": -0.034722222222222224,
+        "bootstrap95": [
+          -0.06527777777777778,
+          -0.0048437499999999314
+        ]
+      },
+      "parse_ok": {
+        "mean_delta": -0.030555555555555558,
+        "bootstrap95": [
+          -0.0638888888888889,
+          4.625929269271486e-19
+        ]
+      },
+      "exact": {
+        "mean_delta": -0.041666666666666664,
+        "bootstrap95": [
+          -0.075,
+          -0.011111111111111112
+        ]
+      }
+    },
+    "interpretation": "Paired by request, averaging seeds within request. Synthetic template correlation limits generalization; not proof of equivalence."
+  }
+}

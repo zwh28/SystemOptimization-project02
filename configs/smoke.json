@@ -1,0 +1,3 @@
+[
+  {"name": "smoke-default", "batch_size": 1, "bucket": false, "delta": "auto", "attention": "auto"}
+]

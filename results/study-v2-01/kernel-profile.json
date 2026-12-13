@@ -1,0 +1,9 @@
+[
+  {
+    "name": "V3",
+    "batch_size": 8,
+    "bucket": false,
+    "delta": "fla",
+    "attention": "auto"
+  }
+]

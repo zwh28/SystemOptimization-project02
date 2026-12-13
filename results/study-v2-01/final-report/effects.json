@@ -1,0 +1,105 @@
+{
+  "speedups": [
+    {
+      "before": "cross-base",
+      "after": "cross-app",
+      "paired_repeats": 5,
+      "ratios": [
+        6.456095490031589,
+        6.24392203937259,
+        7.723405626881339,
+        8.614640878740811,
+        7.260327879731686
+      ],
+      "geometric_mean": 7.209181085893014,
+      "bootstrap95": [
+        6.52172096972104,
+        7.969106953593052
+      ],
+      "interpretation": "Five-repeat paired bootstrap describes measured variability, not universal hardware performance."
+    },
+    {
+      "before": "cross-base",
+      "after": "cross-kernel",
+      "paired_repeats": 5,
+      "ratios": [
+        1.173797208089687,
+        1.1218779086551427,
+        1.1474940046362934,
+        1.1610960311993983,
+        1.3210551874461849
+      ],
+      "geometric_mean": 1.1830841579262708,
+      "bootstrap95": [
+        1.1398613727205158,
+        1.2516309381154371
+      ],
+      "interpretation": "Five-repeat paired bootstrap describes measured variability, not universal hardware performance."
+    },
+    {
+      "before": "cross-app",
+      "after": "V3",
+      "paired_repeats": 5,
+      "ratios": [
+        1.2316052366431178,
+        1.1973460311202353,
+        0.9002194312199214,
+        0.9442714532845842,
+        1.1621944441175314
+      ],
+      "geometric_mean": 1.0781595866040243,
+      "bootstrap95": [
+        0.9622154759379262,
+        1.203738750039885
+      ],
+      "interpretation": "Five-repeat paired bootstrap describes measured variability, not universal hardware performance."
+    },
+    {
+      "before": "cross-base",
+      "after": "V3",
+      "paired_repeats": 5,
+      "ratios": [
+        7.951361013790922,
+        7.476135272466936,
+        6.952759820511861,
+        8.134559462093373,
+        8.437912724295781
+      ],
+      "geometric_mean": 7.772647699319966,
+      "bootstrap95": [
+        7.279416589786908,
+        8.21704984205817
+      ],
+      "interpretation": "Five-repeat paired bootstrap describes measured variability, not universal hardware performance."
+    }
+  ],
+  "quality": {
+    "before": "cross-app",
+    "after": "V3",
+    "matched_requests": 120,
+    "metrics": {
+      "correct_fields": {
+        "mean_delta": -0.034722222222222224,
+        "bootstrap95": [
+          -0.06527777777777778,
+          -0.0048437499999999314
+        ]
+      },
+      "parse_ok": {
+        "mean_delta": -0.030555555555555558,
+        "bootstrap95": [
+          -0.0638888888888889,
+          4.625929269271486e-19
+        ]
+      },
+      "exact": {
+        "mean_delta": -0.041666666666666664,
+        "bootstrap95": [
+          -0.075,
+          -0.011111111111111112
+        ]
+      }
+    },
+    "interpretation": "Paired by request, averaging seeds within request. Synthetic template correlation limits generalization; not proof of equivalence."
+  }
+}

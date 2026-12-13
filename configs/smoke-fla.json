@@ -1,0 +1,3 @@
+[
+  {"name": "smoke-fla", "batch_size": 1, "bucket": false, "delta": "fla", "attention": "auto"}
+]

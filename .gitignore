@@ -1,0 +1,10 @@
+.venv*/
+.cache/
+.repro/
+models/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env*
+/results/run-*
+/results/environment.json

@@ -1,0 +1,37 @@
+{
+  "baseline": {
+    "name": "reference",
+    "batch_size": 8,
+    "bucket": false,
+    "delta": "reference",
+    "attention": "auto"
+  },
+  "candidate": {
+    "name": "fla",
+    "batch_size": 8,
+    "bucket": false,
+    "delta": "fla",
+    "attention": "auto"
+  },
+  "comparisons": [
+    {
+      "finite": true,
+      "mean_abs_error": 0.044106047600507736,
+      "max_abs_error": 0.3125,
+      "top1_match": 1.0
+    },
+    {
+      "finite": true,
+      "mean_abs_error": 0.0435798242688179,
+      "max_abs_error": 0.3203125,
+      "top1_match": 1.0
+    },
+    {
+      "finite": true,
+      "mean_abs_error": 0.0427982471883297,
+      "max_abs_error": 0.375,
+      "top1_match": 1.0
+    }
+  ],
+  "interpretation": "Numerical evidence, not a formal proof or automatic quality acceptance."
+}

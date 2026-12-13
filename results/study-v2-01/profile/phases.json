@@ -1,0 +1,15 @@
+{
+  "phases": {
+    "prefill": {
+      "calls": 1,
+      "cpu_range_s": 0.879037039,
+      "device_range_s": null
+    },
+    "decode": {
+      "calls": 15,
+      "cpu_range_s": 0.8584696489999998,
+      "device_range_s": null
+    }
+  },
+  "interpretation": "Independent profiler ranges, not authoritative wall-clock TTFT or end-to-end throughput."
+}

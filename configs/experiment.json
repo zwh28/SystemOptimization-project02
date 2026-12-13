@@ -1,0 +1,16 @@
+{
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "model_dir": "models/qwen3.5-0.8b",
+  "seed": 20261109,
+  "targets": [128, 512, 1024],
+  "batch_sizes": [1, 2, 4, 8],
+  "warmup_batches": 3,
+  "repeats": 5,
+  "performance_tokens": 128,
+  "profile_tokens": 16,
+  "quality_tokens": 256,
+  "quality_seeds": [17, 29, 43],
+  "sampling": {"temperature": 1.0, "top_p": 1.0, "top_k": 20, "repetition_penalty": 1.0},
+  "telemetry_interval_s": 1.0
+}

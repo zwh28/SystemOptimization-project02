@@ -1,0 +1,11 @@
+{
+  "seed": 20261109,
+  "source": "synthetic, not production",
+  "data_version": 2,
+  "human_review_status": "pending",
+  "count": 144,
+  "sha256": {
+    "calibration": "a623756d138eb4d676b857f27850d54b4b9a75996442d10f4f9e20817642235a",
+    "formal": "9a2cbf45076c997f5877e67780643f98f00bf587649adac475cb158da6f7e67b"
+  }
+}

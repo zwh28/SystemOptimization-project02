@@ -1,0 +1,73 @@
+{
+  "model_load_s": 1.1505597659997875,
+  "first_call_s": 29.59037242100021,
+  "same_shape_second_call_s": 0.8268846080009098,
+  "input_tokens": 1024,
+  "output_tokens": 16,
+  "runtime": {
+    "spec": {
+      "name": "cold-kernel-probe",
+      "batch_size": 1,
+      "bucket": false,
+      "delta": "fla",
+      "attention": "auto"
+    },
+    "attention_resolved": "sdpa",
+    "delta_before": {
+      "torch_chunk_gated_delta_rule": [
+        "transformers.models.qwen3_5.modeling_qwen3_5.torch_chunk_gated_delta_rule",
+        "transformers.models.qwen3_5.modeling_qwen3_5.torch_chunk_gated_delta_rule",
+        "fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule",
+        "fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule",
+        "fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule"
+      ],
+      "torch_recurrent_gated_delta_rule": [
+        "transformers.models.qwen3_5.modeling_qwen3_5.torch_recurrent_gated_delta_rule",
+        "transformers.models.qwen3_5.modeling_qwen3_5.torch_recurrent_gated_delta_rule",
+        "fla.ops.gated_delta_rule.fused_recurrent.fused_recurrent_gated_delta_rule"
+      ],
+      "causal_conv1d_fn": [
+        "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_fn",
+        "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_fn"
+      ],
+      "causal_conv1d_update": [
+        "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_update",
+        "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_update"
+      ]
+    },
+    "delta_after": {
+      "torch_chunk_gated_delta_rule": [
+        "fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule",
+        "fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule",
+        "fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule"
+      ],
+      "torch_recurrent_gated_delta_rule": [
+        "fla.ops.gated_delta_rule.fused_recurrent.fused_recurrent_gated_delta_rule"
+      ],
+      "causal_conv1d_fn": [
+        "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_fn",
+        "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_fn"
+      ],
+      "causal_conv1d_update": [
+        "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_update",
+        "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_update"
+      ]
+    },
+    "calls": {
+      "generate:causal_conv1d_fn": 36,
+      "generate:torch_chunk_gated_delta_rule": 36,
+      "generate:causal_conv1d_update": 540,
+      "generate:torch_recurrent_gated_delta_rule": 540
+    },
+    "load_s": 1.1505597659997875,
+    "compile_first_decode_s": null,
+    "parameter_count": 752393024,
+    "loading": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    }
+  },
+  "interpretation": "Fresh Triton-cache first call includes JIT and other initialization. Difference is not pure compiler time; neither call is used as a formal stable result."
+}
